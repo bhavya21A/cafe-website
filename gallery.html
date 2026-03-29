@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Veloura Café</title>
+  <meta
+    name="description"
+    content="Explore the moments, corners, coffee, and cozy work-life vibe of Veloura Café."
+  />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Veloura<span> Café</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-cta">Visit Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       PAGE HERO
+  ========================== -->
+  <section class="page-hero page-hero-gallery">
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content reveal show">
+      <p class="hero-tag">Coffee • Corners • Creativity • Conversations</p>
+      <h1>Moments That Feel Like Home</h1>
+      <p class="hero-text">
+        From quiet coffee breaks and work sessions to warm conversations and
+        meaningful little moments — this is the atmosphere Veloura is built for.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================
+       GALLERY INTRO
+  ========================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal show">
+        <p class="section-subtitle">Our Gallery</p>
+        <h2 class="section-title">More Than a Café, It’s a Mood</h2>
+        <p class="section-text">
+          Every table, every cup, and every corner is made for people who enjoy
+          slow mornings, good coffee, aesthetic spaces, and stories worth remembering.
+        </p>
+      </div>
+
+      <div class="gallery-page-tabs reveal show">
+        <button class="gallery-page-tab active" data-gallery="all">All</button>
+        <button class="gallery-page-tab" data-gallery="moments">Moments</button>
+        <button class="gallery-page-tab" data-gallery="coffee">Coffee</button>
+        <button class="gallery-page-tab" data-gallery="space">Space</button>
+        <button class="gallery-page-tab" data-gallery="worklife">Work & Read</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       GALLERY GRID
+  ========================== -->
+  <section class="gallery-page section">
+    <div class="container">
+      <div class="gallery-page-grid">
+
+        <article class="gallery-page-item reveal show" data-gallery-category="moments">
+          <img src="images/gallery-1.jpg" alt="Person playing guitar in a cozy café" />
+          <div class="gallery-page-overlay">
+            <span>Moments</span>
+            <h3>Evenings with Music</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="space">
+          <img src="images/gallery-2.jpg" alt="Cafe entry wall with a story quote board" />
+          <div class="gallery-page-overlay">
+            <span>Space</span>
+            <h3>Stories Begin Here</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="coffee">
+          <img src="images/gallery-3.jpg" alt="Espresso coffee with phone on a café table" />
+          <div class="gallery-page-overlay">
+            <span>Coffee</span>
+            <h3>Espresso & Scrolls</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="worklife">
+          <img src="images/gallery-4.jpg" alt="Iced drink beside a laptop on a wooden table" />
+          <div class="gallery-page-overlay">
+            <span>Work & Read</span>
+            <h3>Work-Friendly Sips</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="space">
+          <img src="images/gallery-5.jpg" alt="Minimal café seating interior" />
+          <div class="gallery-page-overlay">
+            <span>Space</span>
+            <h3>Quiet Cozy Corners</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="worklife">
+          <img src="images/gallery-6.jpg" alt="Book and latte on a café table" />
+          <div class="gallery-page-overlay">
+            <span>Work & Read</span>
+            <h3>Books & Warm Lattes</h3>
+          </div>
+        </article>
+
+        <article class="gallery-page-item reveal show" data-gallery-category="moments">
+          <img src="images/gallery-7.jpg" alt="Taking a photo of dessert and coffee in a café" />
+          <div class="gallery-page-overlay">
+            <span>Moments</span>
+            <h3>Made to Be Shared</h3>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CTA
+  ========================== -->
+  <section class="visit section">
+    <div class="container reveal show">
+      <div class="visit-card">
+        <p class="section-subtitle">Come Experience It</p>
+        <h2 class="section-title">Some Places Feel Better in Person</h2>
+        <p>
+          Step in for a coffee, stay for the vibe, and make a few moments of your own.
+        </p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Visit Us</a>
+          <a href="menu.html" class="btn btn-secondary">Explore Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Veloura<span> Café</span></a>
+        <p>
+          Crafted coffee, warm interiors, and good moments — all in one place.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="ri-instagram-line"></i></a>
+          <a href="#"><i class="ri-facebook-circle-line"></i></a>
+          <a href="#"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Veloura Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

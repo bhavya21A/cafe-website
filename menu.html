@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Veloura Café</title>
+  <meta
+    name="description"
+    content="Explore the full café menu of Veloura Café including coffee, snacks, desserts, and refreshing drinks."
+  />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Veloura<span> Café</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link active">Menu</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-cta">Visit Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       PAGE HERO
+  ========================== -->
+  <section class="page-hero page-hero-menu">
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content reveal show">
+      <p class="hero-tag">Freshly Brewed • Freshly Served • Made to Crave</p>
+      <h1>A Menu Built for Every Mood</h1>
+      <p class="hero-text">
+        From strong coffees and cool drinks to comforting bites and sweet
+        desserts, every item is made to turn a quick stop into a satisfying one.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================
+       MENU INTRO
+  ========================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal show">
+        <p class="section-subtitle">Our Full Menu</p>
+        <h2 class="section-title">Pick Your Favorite, Then Add One More</h2>
+        <p class="section-text">
+          A café menu should feel easy to browse and hard to resist. Start with
+          what you came for, then order what you didn’t plan to.
+        </p>
+      </div>
+
+      <div class="menu-page-tabs reveal show">
+        <button class="menu-page-tab active" data-menu="all">All</button>
+        <button class="menu-page-tab" data-menu="coffee">Coffee</button>
+        <button class="menu-page-tab" data-menu="coolers">Coolers</button>
+        <button class="menu-page-tab" data-menu="snacks">Snacks</button>
+        <button class="menu-page-tab" data-menu="desserts">Desserts</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       COFFEE
+  ========================== -->
+  <section class="menu-page-section menu-group" data-menu-category="coffee">
+    <div class="container">
+      <div class="menu-category-head reveal show">
+        <div>
+          <p class="section-subtitle">Coffee Selection</p>
+          <h2 class="section-title">Warm, Strong, Smooth</h2>
+        </div>
+      </div>
+
+      <div class="menu-page-grid">
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+            alt="Cappuccino"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Cappuccino</h3>
+              <span>₹149</span>
+            </div>
+            <p>Classic espresso topped with creamy milk foam and balanced flavor.</p>
+            <small>Bestseller ⭐</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"
+            alt="Latte"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Café Latte</h3>
+              <span>₹159</span>
+            </div>
+            <p>Silky milk, rich espresso, and a café classic that always works.</p>
+            <small>Smooth & Creamy</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80"
+            alt="Americano"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Americano</h3>
+              <span>₹129</span>
+            </div>
+            <p>Clean, bold, and perfect for those who like their coffee stronger.</p>
+            <small>Strong Pick</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1200&q=80"
+            alt="Mocha"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Mocha</h3>
+              <span>₹179</span>
+            </div>
+            <p>Chocolate meets coffee in a rich, indulgent, and comforting cup.</p>
+            <small>Chocolate Lover</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       COOLERS
+  ========================== -->
+  <section class="menu-page-section menu-group" data-menu-category="coolers">
+    <div class="container">
+      <div class="menu-category-head reveal show">
+        <div>
+          <p class="section-subtitle">Cold Refreshers</p>
+          <h2 class="section-title">Chilled, Sweet, Refreshing</h2>
+        </div>
+      </div>
+
+      <div class="menu-page-grid">
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1200&q=80"
+            alt="Cold Coffee"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Cold Coffee</h3>
+              <span>₹179</span>
+            </div>
+            <p>Rich café-style cold coffee blended smooth and served chilled.</p>
+            <small>Most Ordered</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1200&q=80"
+            alt="Iced Latte"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Iced Latte</h3>
+              <span>₹169</span>
+            </div>
+            <p>Refreshing espresso and chilled milk served over ice.</p>
+            <small>Light & Cool</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1517093728432-6d58bfb2fd83?auto=format&fit=crop&w=1200&q=80"
+            alt="Strawberry Shake"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Strawberry Shake</h3>
+              <span>₹189</span>
+            </div>
+            <p>Sweet, creamy, and refreshing with a fruity café-style finish.</p>
+            <small>Summer Favorite</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=1200&q=80"
+            alt="Chocolate Frappe"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Chocolate Frappe</h3>
+              <span>₹199</span>
+            </div>
+            <p>Thick, cold, and topped for a dessert-like café drink experience.</p>
+            <small>Under ₹199</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       SNACKS
+  ========================== -->
+  <section class="menu-page-section menu-group" data-menu-category="snacks">
+    <div class="container">
+      <div class="menu-category-head reveal show">
+        <div>
+          <p class="section-subtitle">Quick Bites</p>
+          <h2 class="section-title">Comforting and Easy to Share</h2>
+        </div>
+      </div>
+
+      <div class="menu-page-grid">
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80"
+            alt="Burger"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Classic Burger</h3>
+              <span>₹229</span>
+            </div>
+            <p>Juicy, cheesy, layered, and made for the kind of bite people remember.</p>
+            <small>Chef’s Pick</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80"
+            alt="Pizza"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Farmhouse Pizza</h3>
+              <span>₹299</span>
+            </div>
+            <p>Crispy base, loaded toppings, and the perfect shareable café plate.</p>
+            <small>Perfect to Share</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=80"
+            alt="White Sauce Pasta"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>White Sauce Pasta</h3>
+              <span>₹249</span>
+            </div>
+            <p>Creamy, rich, and comforting with a premium café-style plating.</p>
+            <small>Customer Favorite</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1200&q=80"
+            alt="Loaded Fries"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Loaded Fries</h3>
+              <span>₹169</span>
+            </div>
+            <p>Crispy fries topped with sauces, seasoning, and café-style indulgence.</p>
+            <small>Quick Add-On</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       DESSERTS
+  ========================== -->
+  <section class="menu-page-section menu-group" data-menu-category="desserts">
+    <div class="container">
+      <div class="menu-category-head reveal show">
+        <div>
+          <p class="section-subtitle">Sweet Endings</p>
+          <h2 class="section-title">Because One Dessert Is Never Enough</h2>
+        </div>
+      </div>
+
+      <div class="menu-page-grid">
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1200&q=80"
+            alt="Chocolate Pastry"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Chocolate Pastry</h3>
+              <span>₹139</span>
+            </div>
+            <p>Soft layers, rich chocolate, and a perfect sweet café finish.</p>
+            <small>Sweet Favorite</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=80"
+            alt="Belgian Waffles"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Belgian Waffles</h3>
+              <span>₹189</span>
+            </div>
+            <p>Golden waffles topped with syrup and irresistible café-style sweetness.</p>
+            <small>Under ₹199</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1200&q=80"
+            alt="Brownie with Ice Cream"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Brownie with Ice Cream</h3>
+              <span>₹199</span>
+            </div>
+            <p>Warm brownie and cold ice cream — simple, classic, and always loved.</p>
+            <small>Hot + Cold Combo</small>
+          </div>
+        </article>
+
+        <article class="menu-page-card reveal show">
+          <img
+            src="https://images.unsplash.com/photo-1464306076886-debede6d7d44?auto=format&fit=crop&w=1200&q=80"
+            alt="Blueberry Cheesecake"
+          />
+          <div class="menu-page-card-body">
+            <div class="menu-page-top">
+              <h3>Blueberry Cheesecake</h3>
+              <span>₹219</span>
+            </div>
+            <p>Creamy, smooth, and topped with fruit for a premium dessert finish.</p>
+            <small>Premium Pick</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CTA
+  ========================== -->
+  <section class="visit section">
+    <div class="container reveal show">
+      <div class="visit-card">
+        <p class="section-subtitle">Still Deciding?</p>
+        <h2 class="section-title">Come In Hungry, Leave With Favorites</h2>
+        <p>
+          Pair your coffee with a snack, add dessert at the end, and make the
+          café visit worth repeating.
+        </p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Visit Us</a>
+          <a href="gallery.html" class="btn btn-secondary">See Gallery</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Veloura<span> Café</span></a>
+        <p>
+          Crafted coffee, warm interiors, and good moments — all in one place.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="ri-instagram-line"></i></a>
+          <a href="#"><i class="ri-facebook-circle-line"></i></a>
+          <a href="#"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Veloura Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

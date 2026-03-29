@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloura Café</title>
+  <meta name="description" content="A premium café website template for modern coffee spaces." />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Veloura<span> Café</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-cta">Visit Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">
+        <i class="ri-menu-line"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       HERO
+  ========================== -->
+  <section class="hero video-hero" id="home">
+
+    <!-- VIDEO -->
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="videos/cafe.mp4" type="video/mp4" />
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content reveal">
+      <p class="hero-tag">Freshly Brewed • Warm Conversations • Everyday Comfort</p>
+      <h1>Brewed for Moments, Not Just Coffee</h1>
+      <p class="hero-text">
+        Step into a cozy café experience where handcrafted coffee, delicious bites,
+        and inviting interiors come together beautifully.
+      </p>
+
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-primary">View Menu</a>
+        <a href="contact.html" class="btn btn-secondary">Visit Us</a>
+      </div>
+
+      <a href="#home-preview-about" class="scroll-down" aria-label="Scroll Down">
+        <i class="ri-arrow-down-line"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================
+       ABOUT PREVIEW
+  ========================== -->
+  <section class="about section" id="home-preview-about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img
+          src="images/aboutcafe.jpg"
+          alt="Cozy café interior"
+        />
+      </div>
+
+      <div class="about-content reveal">
+        <p class="section-subtitle">About Us</p>
+        <h2 class="section-title">More Than Just a Café</h2>
+        <p>
+          We’re not just serving coffee. We’re creating a space where conversations flow,
+          ideas spark, and slow mornings feel special.
+        </p>
+        <p>
+          Whether it’s your quick morning stop, your work break, or a weekend catch-up with
+          friends, Veloura Café brings warmth to every visit.
+        </p>
+        <a href="about.html" class="btn btn-primary">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FEATURED MENU PREVIEW
+  ========================== -->
+  <section class="menu section" id="home-preview-menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-subtitle">Featured Menu</p>
+        <h2 class="section-title">A Quick Look at Customer Favorites</h2>
+        <p class="section-text">
+          Just enough to tempt the craving. Explore the full menu for everything we serve.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal">
+          <img src="images/Cappuccino.jpg" alt="Cappuccino" />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Cappuccino</h3>
+              <span>₹149</span>
+            </div>
+            <p>Rich espresso with velvety milk foam for the perfect everyday cup.</p>
+            <small>Bestseller ⭐</small>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <img src="images/coldcoffee.jpg" alt="Cold Coffee" />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Cold Coffee</h3>
+              <span>₹179</span>
+            </div>
+            <p>Chilled, creamy, and smooth with a refreshing café-style finish.</p>
+            <small>Most Ordered</small>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Classic Burger" />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Classic Burger</h3>
+              <span>₹229</span>
+            </div>
+            <p>Juicy, cheesy, and stacked with fresh ingredients for a satisfying bite.</p>
+            <small>Chef’s Pick</small>
+          </div>
+        </article>
+
+        <article class="menu-card reveal">
+          <img src="images/chocolatepastry.jpg" alt="Chocolate Pastry" />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Chocolate Pastry</h3>
+              <span>₹139</span>
+            </div>
+            <p>Decadent, soft, and layered with rich chocolate goodness.</p>
+            <small>Sweet Favorite</small>
+          </div>
+        </article>
+
+        <article class="menu-card reveal ">
+          <img
+            src="images/espresso.jpg"
+            alt="Espresso"
+          />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Espresso</h3>
+              <span>₹129</span>
+            </div>
+            <p>Sharp, smooth, and unapologetically strong.
+            Made for those who like their coffee real.</p>
+            <small>Strong Pick</small>
+          </div>
+        </article>
+
+        <article class="menu-card reveal ">
+          <img
+            src="images/Mocha.jpg"
+            alt="Mocha"
+          />
+          <div class="menu-card-body">
+            <div class="menu-top">
+              <h3>Mocha</h3>
+              <span>₹129</span>
+            </div>
+            <p>Deep coffee notes balanced with rich cocoa.
+            Comfort in a cup, with every sip.</p>
+            <small>Most Ordered</small>
+          </div>
+        </article>
+      </div>
+
+      <div class="home-preview-cta reveal">
+        <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       REVIEWS
+  ========================== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-subtitle">Customer Love</p>
+        <h2 class="section-title">Why People Keep Coming Back</h2>
+        <p class="section-text">
+          Great coffee brings people in. Great experience brings them back.
+        </p>
+      </div>
+
+      <div class="reviews-summary reveal">
+        <div class="reviews-rating">
+          <h3>4.8<span>/5</span></h3>
+          <p>Rated by happy customers</p>
+        </div>
+
+        <div class="reviews-stars">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <span>Based on 250+ reviews</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-top">
+            <h4>Priya Sharma</h4>
+            <div class="review-stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+          </div>
+          <p>
+            Loved the ambience and the coffee was genuinely amazing. Perfect place
+            for casual meetups and pictures.
+          </p>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <h4>Rohan Mehta</h4>
+            <div class="review-stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+          </div>
+          <p>
+            One of the best café spots for coffee and quick bites. The vibe feels
+            premium without being too formal.
+          </p>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <h4>Aanya Verma</h4>
+            <div class="review-stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+          </div>
+          <p>
+            The desserts were so good and the interiors are super aesthetic.
+            Definitely a place I’d recommend to friends.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       GALLERY PREVIEW
+  ========================== -->
+  <section class="gallery section" id="home-preview-gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-subtitle">Moments at Veloura</p>
+        <h2 class="section-title">Coffee, Corners & Conversations</h2>
+        <p class="section-text">
+          A glimpse of the quiet work sessions, warm coffee breaks, and aesthetic
+          corners that make people stay a little longer.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="images/gallery-1.jpg" alt="Person playing guitar in café" />
+          <div class="gallery-overlay">
+            <span>Moments</span>
+            <h4>Evenings with Music</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="images/gallery-3.jpg" alt="Espresso and phone on table" />
+          <div class="gallery-overlay">
+            <span>Coffee</span>
+            <h4>Espresso & Scrolls</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="images/gallery-5.jpg" alt="Minimal café seating" />
+          <div class="gallery-overlay">
+            <span>Space</span>
+            <h4>Cozy Corners</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="images/gallery-7.jpg" alt="Taking photo of dessert in café" />
+          <div class="gallery-overlay">
+            <span>Moments</span>
+            <h4>Made to Be Shared</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-preview-cta reveal">
+        <a href="gallery.html" class="btn btn-primary">Explore Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       INSTAGRAM
+  ========================== -->
+  <section class="instagram section" id="instagram">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-subtitle">Follow Our Feed</p>
+        <h2 class="section-title">Made for Instagram Moments</h2>
+        <p class="section-text">
+          Coffee, comfort, good food, and corners worth capturing.
+        </p>
+      </div>
+
+      <div class="instagram-grid">
+        <a href="#" class="instagram-item reveal">
+          <img src="images/gallery-3.jpg" alt="Coffee cup aesthetic" />
+          <div class="instagram-overlay">
+            <i class="ri-instagram-line"></i>
+          </div>
+        </a>
+
+        <a href="#" class="instagram-item reveal">
+          <img src="images/gallery-5.jpg" alt="Cafe interior" />
+          <div class="instagram-overlay">
+            <i class="ri-instagram-line"></i>
+          </div>
+        </a>
+
+        <a href="#" class="instagram-item reveal">
+          <img src="images/gallery-7.jpg" alt="Dessert aesthetic" />
+          <div class="instagram-overlay">
+            <i class="ri-instagram-line"></i>
+          </div>
+        </a>
+
+        <a href="#" class="instagram-item reveal">
+          <img src="images/gallery-1.jpg" alt="People in cafe" />
+          <div class="instagram-overlay">
+            <i class="ri-instagram-line"></i>
+          </div>
+        </a>
+      </div>
+
+      <div class="home-preview-cta reveal">
+        <a href="#" class="btn btn-primary">Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       VISIT / CTA
+  ========================== -->
+  <section class="visit section" id="visit">
+    <div class="container reveal">
+      <div class="visit-card">
+        <p class="section-subtitle">Visit Veloura</p>
+        <h2 class="section-title">Ready to Experience It?</h2>
+        <p>
+          Come in for your favorite brew, a quiet work session, or a catch-up with friends.
+          We’d love to host you.
+        </p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Reserve a Table</a>
+          <a href="https://wa.me/910000000000" class="btn btn-secondary" target="_blank">Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CONTACT PREVIEW
+  ========================== -->
+  <section class="contact section" id="home-preview-contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-subtitle">Contact Us</p>
+        <h2 class="section-title">Find Us Easily</h2>
+
+        <div class="contact-list">
+          <div>
+            <h4>Address</h4>
+            <p>123 Café Street, Model Town, New Delhi, India</p>
+          </div>
+          <div>
+            <h4>Call</h4>
+            <p>+91 98765 43210</p>
+          </div>
+          <div>
+            <h4>Timings</h4>
+            <p>Mon – Sun : 10:00 AM – 11:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:+919876543210" class="btn btn-primary">Call Now</a>
+          <a href="contact.html" class="btn btn-secondary">Full Contact Page</a>
+        </div>
+      </div>
+
+      <div class="contact-map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.89796967863!2d77.04417306765871!3d28.52755441096267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d194f47f1d4fd%3A0x6f9d98efb725f0c5!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Cafe Location"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       WHATSAPP BOOKING
+  ========================== -->
+  <section class="whatsapp-booking section" id="booking">
+    <div class="container">
+      <div class="whatsapp-booking-card reveal">
+        <div class="whatsapp-booking-content">
+          <p class="section-subtitle">Quick Reservation</p>
+          <h2 class="section-title">Book a Table on WhatsApp</h2>
+          <p>
+            Planning to visit? Reserve your table instantly and get a faster response
+            directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="whatsapp-booking-action">
+          <a
+            href="https://wa.me/919876543210?text=Hi%20Veloura%20Caf%C3%A9%2C%20I%20want%20to%20book%20a%20table."
+            class="btn btn-primary"
+            target="_blank"
+          >
+            Book via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Veloura<span> Café</span></a>
+        <p>
+          Crafted coffee, warm interiors, and good moments — all in one place.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="ri-instagram-line"></i></a>
+          <a href="#"><i class="ri-facebook-circle-line"></i></a>
+          <a href="#"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Veloura Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
